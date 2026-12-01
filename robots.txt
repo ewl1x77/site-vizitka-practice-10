@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://first-olivine-f478w.ship.place/sitemap.xml
